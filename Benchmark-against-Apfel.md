@@ -13,12 +13,10 @@ This page contains a summary of the possible issues found during the benchmark o
 | TRN | S,T24 | ALL       | ALL    | S, T24 |
 
 
+## FFNS
 
-
-## FFNS 
-
-|     | LO | NLO | SV_NLO | IC_NLO |
-|-----|----|-----|--------|--------|
-| EXA | ok | ok  | ok     | ok     |
-| EXP |    |     |        |        |
-| TRN |    |     |        |        |
+|     | LO | NLO          | SV_NLO      | IC_NLO   |
+|-----|----|--------------|-------------|----------|
+| EXA | ok | ok           | ok          | ok       |
+| EXP | ok | ok           | g @ XIR=0.7 | g @low x |
+| TRN | ok | V,g @ low x  | V,g         | low x    |
