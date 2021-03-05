@@ -1,5 +1,9 @@
 This page contains a summary of the possible issues found during the benchmark of Eko against Apfel.
 
+* **Q^2**: 10e3, 10e4 
+* **SV** means: XIR = 1/sqrt(2), sqrt(2)
+* **IC** means: IC=1, mc, Qmc = 2.
+
 ## ZM
 
 |     | LO    | NLO       | SV_NLO | IC_NLO |
@@ -9,8 +13,7 @@ This page contains a summary of the possible issues found during the benchmark o
 | TRN | S,T24 | ALL       | ALL    | S, T24 |
 
 
-SV : XIR = 1/sqrt(2), sqrt(2)
-IC : mc, Qmc = 2.
+
 
 ## FFNS 
 
