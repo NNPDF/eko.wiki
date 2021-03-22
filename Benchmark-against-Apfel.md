@@ -8,8 +8,8 @@ This page contains a summary of the possible issues found during the benchmark o
 
 |     | LO    | NLO       | SV_NLO | IC_NLO | NNLO     |SV_NNLO   |
 |-----|-------|-----------|--------|--------|----------|----------|
-| EXA | T24   | S, T24    | ALL    | T24    | T24      | ALL      |
-| EXP | S,T24 | S, g, T24 | ALL    | T24    | S,T15,T24| ALL      |
+| EXA | T24   | S, T24    | ALL    | T24    |  |  |
+| EXP | S,T24 | S, g, T24 | ALL    | T24    |  |  |
 | TRN | S,T24 | ALL       | ALL    | S, T24 |  |  |
 
 
