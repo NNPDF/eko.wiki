@@ -15,8 +15,8 @@ This page contains a summary of the possible issues found during the benchmark o
 
 ## FFNS
 
-|     | LO | NLO          | SV_NLO      | IC_NLO   | NNLO   |SV_NNLO      |
-|-----|----|--------------|-------------|----------|--------|-------------|
-| EXA | ok | ok           | ok          | ok       |ok      |ok           |
-| EXP | ok | ok           | g @ XIR=0.7 | g @low x |ok      |S,g @ XIR=0.7|
-| TRN | ok | V,g @ low x  | V,g         | low x    | | |
+|     | LO | NLO          | SV_NLO      | IC_NLO   | NNLO       |SV_NNLO      |
+|-----|----|--------------|-------------|----------|------------|-------------|
+| EXA | ok | ok           | ok          | ok       |ok          |ok           |
+| EXP | ok | ok           | g @ XIR=0.7 | g @low x |ok          |S,g @ XIR=0.7|
+| TRN | ok | V,g @ low x  | V,g         | low x    |V,g @ low x |low x@ XIR=0.7|
