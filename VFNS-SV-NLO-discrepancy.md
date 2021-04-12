@@ -1,5 +1,18 @@
 # VFNS-SV discrepancy exploration
 
+A few-percent discrepancy is observed @ NLO in some regimes for some flavors
+when doing Scale Variations (SV) in a Variable Flavor Number Scheme (VFNS).
+
+It is about:
+
+- a 1-2.5% discrepancy in the and large-x for all PDFs
+  - in the very-large-x a discrepancy is expected because of vanishing PDFs and
+    sparse interpolation x-grid (makes more difficult to quote an upper bound
+    for this error)
+- a 1.5% discrepancy in the small-x for those non-singlet flavors that are
+  vanishing in the small-x
+- a 2-3% for gluon-singlet in the small-x
+
 ## Benchmarks
 
 - no problem @ LO
@@ -11,6 +24,17 @@
     present @ LO, where it was ~0.05% as the others)
   - `60d31eca6f3530e925d7a865fd88476cdb9a5cf8b8d17283bfe5fef6ff0807f5`
   - numbers are referred to the diff with LO (so pure NLO correction)
+
+Notice that a pure NLO correction comparison is not that meaningful, because the
+NLO part is not generated independently from the LO (like in process
+cross-sections calculations), since it enhance the differential equation to the
+NLO, and then the solution is generated all together (it is not the solution to
+be expanded in series but the equation).
+
+### Reproducibility
+
+The setup and obtained numbers can be found in the ekomark generated [benchmark
+database](./vfns-sv-nlo.db).
 
 ## Code
 
@@ -45,6 +69,9 @@ Looks like the effect of scale variations is just to enhance discrepancies that
 were already present in the non-scale-varied analogous setup, through an unknown
 mechanism that correlates with the presence of thresholds.
 
+Indeed there is somehow a _continuous deterioration_ going towards more complex
+options, rather than a newly introduced discrepancy when toggling some features.
+
 The comparison has been performed against APFEL because:
 
 - it is the software used to evolve NNPDF PDF-sets
@@ -53,3 +80,11 @@ The comparison has been performed against APFEL because:
 - the NLO LHA benchmark paper is only reliable at the level of % (since even in
   the cases in which APFEL and EKO agree on ‰ or sub-‰ level, and they are
   completely independent codes, the paper has still a % discrepancy)
+
+All in all the conclusion is:
+
+> **There is no reason to claim for an implementation bug in eko**
+
+Even if the numbers are huge and coherent enough to expect a deterministic
+source for the discrepancy (some kind of difference in the numerical strategy
+adopted for the solution integration).
