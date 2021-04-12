@@ -13,6 +13,12 @@ It is about:
   vanishing in the small-x
 - a 2-3% for gluon-singlet in the small-x
 
+The main issue is that the discrepancy has a clear dependency on x, not
+a scattered one, so there is a _systematic_ difference.
+This might be expected since solving the differential equation might turn
+a numerical difference into a consistent one (or some other integration can do
+it).
+
 ## Benchmarks
 
 - no problem @ LO
@@ -80,6 +86,9 @@ The comparison has been performed against APFEL because:
 - the NLO LHA benchmark paper is only reliable at the level of % (since even in
   the cases in which APFEL and EKO agree on ‰ or sub-‰ level, and they are
   completely independent codes, the paper has still a % discrepancy)
+
+eko is stable w.r.t. changing the numerical parameters that control the
+complexity for the numerical integrations.
 
 All in all the conclusion is:
 
