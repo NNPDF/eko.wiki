@@ -1,7 +1,7 @@
 # Pegasus comparison
 
 - comparison in FFNS of current implementation still have relevant discrepancy w.r.t. apfel-pegasus one (i.e. at the level per-mille in the valence)
-- 
+- [x] check same *claimed* solution (`perturbative-exact`, same parameters)
 
 # VFNS-SV discrepancy exploration
 
