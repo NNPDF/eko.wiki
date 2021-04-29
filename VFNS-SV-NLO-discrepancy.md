@@ -1,3 +1,8 @@
+# Pegasus comparison
+
+- comparison in FFNS of current implementation still have relevant discrepancy w.r.t. apfel-pegasus one (i.e. at the level per-mille in the valence)
+- 
+
 # VFNS-SV discrepancy exploration
 
 A few-percent discrepancy is observed @ NLO in some regimes for some flavors
