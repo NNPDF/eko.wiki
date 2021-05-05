@@ -5,7 +5,11 @@
 - [x] using the Mellin path only in the upper imaginary plane is sufficient (relative impact: `~ 1e-5`)
 - [x] check the effect of the Talbot path w.r.t. the pegasus one: relative impact: `~ 1e-6` (see ``test_operator.test_pegasus_path``)
 - [x] check the accuracy of implemented NLO anomalous dimension: they match exactly. 
-- [ ] Inspect the effect on the interpolation 
+- [ ] Inspect the effect on the interpolation
+
+- Apfel accuracy depends on the grid size (as expected), we want to agree both with Pegasus and Apfel only when using an accurate grid.
+ Thus the ratio of the discrepancy w.r.t. apfel-pegasus one depends on the grid size. 
+- Better accuracy with pegasus is found with interpolation using linear polynomials (relative impact: `~ 1e-4`) in the low x region. The opposite (`interpolation_polynomial_degree=4`) holds for `x~1`. 
 
 # VFNS-SV discrepancy exploration
 
