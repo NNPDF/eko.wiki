@@ -3,6 +3,9 @@
 - comparison in FFNS of current implementation still have relevant discrepancy w.r.t. apfel-pegasus one (i.e. at the level per-mille in the valence)
 - [x] check same *claimed* solution (`perturbative-exact`, same parameters)
 - [x] using the Mellin path only in the upper imaginary plane is sufficient (relative impact: `~ 1e-5`)
+- [x] check the effect of the Talbot path w.r.t. the pegasus one: relative impact: `~ 1e-6` (see ``test_operator.test_pegasus_path``)
+- [x] check the accuracy of implemented NLO anomalous dimension: they match exactly. 
+- [] Inspect the effect on the interpolation 
 
 # VFNS-SV discrepancy exploration
 
