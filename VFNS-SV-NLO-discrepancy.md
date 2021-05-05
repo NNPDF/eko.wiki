@@ -2,6 +2,7 @@
 
 - comparison in FFNS of current implementation still have relevant discrepancy w.r.t. apfel-pegasus one (i.e. at the level per-mille in the valence)
 - [x] check same *claimed* solution (`perturbative-exact`, same parameters)
+- [x] using the Mellin path only in the upper imaginary plane is sufficient (relative impact: `~ 1e-5`)
 
 # VFNS-SV discrepancy exploration
 
