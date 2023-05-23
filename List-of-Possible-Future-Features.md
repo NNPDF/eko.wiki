@@ -7,7 +7,11 @@ Here we collect some ideas for the long term development, that have become stale
 - [MSbar Masses Scale Variations #101](https://github.com/N3PDF/eko/issues/101)
 - [HELL Interface #136](https://github.com/N3PDF/eko/issues/136)
 
-
 ### Code & Performance
 
 - [Vectorial integration #54](https://github.com/N3PDF/eko/issues/54)
+
+### Documentation
+
+- [Plots on website #86](https://github.com/NNPDF/eko/issues/86)
+- [ekobox plots #87](https://github.com/NNPDF/eko/issues/87)
